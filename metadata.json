@@ -1,0 +1,6 @@
+{
+  "name": "Tic Tac Toe Arena",
+  "description": "Tactical 3D Tic Tac Toe game with local two-player pass-and-play and Easy, Medium, and Hard Computer AI modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
